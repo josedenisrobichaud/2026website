@@ -14,7 +14,10 @@ sections:
       text: "
       * **Diplôme** : Ingénieure Agronome de l'Institut Agro Montpellier (France ; 2026) 
       
-      * **Stagiaire en 2026**  
+      * **Stagiaire en 2026**
+      
+      * **Mémoire de fin d'étude** : *Endométrite chez la vache laitière : Coûts économiques associés au surtraitement des vaches présentant de
+      l’inflammation utérine sans bactérie cultivable*
       
       * **Intérêts professionnels** : Animaux d'élevage
       

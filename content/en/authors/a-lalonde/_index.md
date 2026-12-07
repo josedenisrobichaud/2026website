@@ -14,7 +14,10 @@ sections:
       text: "
       * **Degree** : Agricultural Engineering Master from the Institut Agro Montpellier (France; 2026)
       
-      * **Intern in 2026**  
+      * **Intern in 2026** 
+      
+      * **Thesis**: *Endometritis in Dairy Cows: Economic Costs Associated with the Overtreatment of Cows with
+      Uterine Inflammation Without Cultivable Bacteria*
       
       * **Professional interests** : Livestock
       
