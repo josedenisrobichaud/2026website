@@ -6,12 +6,12 @@ design:
   # Section spacing
   spacing: '5rem'
 
-# Page sections
+# Page sections (to add if the case: **Some projects have opportunities for students: check it out!**)
 sections:
   - block: collection
     content:
       title: Current Projects
-      text: 'We explore complex questions in animal health and share practical solutions. **Some projects have opportunities for students: check it out!**' 
+      text: 'We explore complex questions in animal health and share practical solutions.' 
       filters:
         folders:
           - projects

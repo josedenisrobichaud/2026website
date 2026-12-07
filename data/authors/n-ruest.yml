@@ -1,0 +1,10 @@
+schema: hugoblox/author/v1
+slug: n ruest
+is_owner: false
+name:
+  display: Nicole Ruest
+  given: Nicole     
+  family: Ruest
+
+user_groups:
+  - Collaborator

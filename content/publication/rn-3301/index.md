@@ -4,7 +4,7 @@ title: Validation of a commercial adenosine triphosphate luminometry swab and th
 authors:
 - N Ruest
 - S Buczinski
-- ' me'
+- _me
 date: '2026-01-01'
 publishDate: '2026-12-07T09:02:37.081284Z'
 publication_types:

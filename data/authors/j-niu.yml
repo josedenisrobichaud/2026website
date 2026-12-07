@@ -1,0 +1,10 @@
+schema: hugoblox/author/v1
+slug: j niu
+is_owner: false
+name:
+  display: Jingcheng (Frank) Niu
+  given: Jingcheng     
+  family: Niu
+
+user_groups:
+  - Collaborator

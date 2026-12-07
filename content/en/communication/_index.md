@@ -1,5 +1,5 @@
 ---
-title: 'Talks'
+title: 'Communication'
 type: landing
 
 design:
@@ -9,11 +9,11 @@ design:
 sections:
   - block: collection
     content:
-      title: Communications
-      text: 'Des balados avec des intervenants du milieu agricole aux présentations scientifiques en ligne, nous aimons partager notre passion de multiples façons.'
+      title: Communication
+      text: 'From podcasts with agricultural stakeholders to online scientific presentations, there are multiple ways we like to share our passion.'
       filters:
         folders:
-          - talks
+          - communication
     design:
       view: article-grid
       fill_image: false

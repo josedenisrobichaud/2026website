@@ -3,7 +3,7 @@ title: A Bayesian latent class analysis approach for assessing the accuracy of n
   language processing models classifying topic and sentiment of public health-related
   social media content
 authors:
-- J Denis-Robichaud
+- _me
 - H Carabin
 - J Niu
 - EE Rees
